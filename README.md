@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/github/followers/Hamza-op?style=flat-square&color=6366f1&labelColor=0f172a&logo=github&label=Followers" alt="followers" />
   </a>
   &nbsp;
-  <!-- LOC_BADGE_START --><img src="https://img.shields.io/badge/Total_Lines_of_Code-173,006-6366f1?style=flat-square&labelColor=0f172a" /><!-- LOC_BADGE_END -->
+  <!-- LOC_BADGE_START --><img src="https://img.shields.io/badge/Total_Lines_of_Code-173,140-6366f1?style=flat-square&labelColor=0f172a" /><!-- LOC_BADGE_END -->
   &nbsp;
   <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-6366f1?style=flat-square&labelColor=0f172a" />
 </div>
@@ -115,7 +115,7 @@ My architectural focus centers on writing clean, type-safe, and testable code, o
 <div align="center">
   <table border="0" cellspacing="0" cellpadding="10">
     <tr>
-      <td>💻 <strong>Total Source Lines of Code:</strong> <code>173,006</code></td>
+      <td>💻 <strong>Total Source Lines of Code:</strong> <code>173,140</code></td>
       <td>🦀 <strong>Systems Code (Rust):</strong> <code>51,561 LOC (29.8%)</code></td>
       <td>📂 <strong>Indexed Repositories:</strong> <code>16</code></td>
     </tr>
